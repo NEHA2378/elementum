@@ -1,0 +1,239 @@
+.testimonial {
+    max-width: 1320px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 200px 1fr 200px;
+    align-items: center;
+    padding: 80px 80px;
+    position: relative;
+    gap: 40px;
+}
+
+/* ── Left avatars ── */
+.testimonial__left {
+    position: relative;
+    height: 420px;
+}
+
+.testimonial__avatar {
+    position: absolute;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.testimonial__avatar:hover {
+    transform: scale(1.08);
+}
+
+.testimonial__avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Left positions */
+.av-l1 {
+    width: 80px;
+    height: 80px;
+    top: 0;
+    left: 60px;
+}
+
+.av-l2 {
+    width: 60px;
+    height: 60px;
+    top: 120px;
+    left: 0;
+}
+
+.av-l3 {
+    width: 120px;
+    height: 120px;
+    top: 160px;
+    left: 40px;
+}
+
+.av-l4 {
+    width: 65px;
+    height: 65px;
+    bottom: 40px;
+    left: 10px;
+}
+
+/* Right positions */
+.av-r1 {
+    width: 75px;
+    height: 75px;
+    top: 0;
+    right: 0;
+}
+
+.av-r2 {
+    width: 60px;
+    height: 60px;
+    top: 120px;
+    right: 60px;
+}
+
+.av-r3 {
+    width: 80px;
+    height: 80px;
+    top: 200px;
+    right: 10px;
+}
+
+.av-r4 {
+    width: 130px;
+    height: 130px;
+    bottom: 20px;
+    right: 0;
+}
+
+/* ── Right avatars ── */
+.testimonial__right {
+    position: relative;
+    height: 420px;
+}
+
+/* ── Center ── */
+.testimonial__center {
+    text-align: center;
+}
+
+.testimonial__heading {
+    font-size: clamp(1.4rem, 2.5vw, 2rem);
+    font-weight: 700;
+    margin-bottom: 32px;
+    color: var(--black);
+}
+
+.testimonial__underline {
+    position: relative;
+    display: inline-block;
+}
+
+.testimonial__underline::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--black);
+}
+
+.testimonial__quote-box {
+    background: #f5f5f5;
+    border-radius: 16px;
+    padding: 32px;
+    position: relative;
+    text-align: center;
+}
+
+.testimonial__open-quote,
+.testimonial__close-quote {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    color: var(--text-muted);
+    opacity: 0.4;
+    line-height: 1;
+    display: block;
+}
+
+.testimonial__open-quote {
+    text-align: left;
+    margin-bottom: -20px;
+}
+
+.testimonial__close-quote {
+    text-align: right;
+    margin-top: -20px;
+}
+
+.testimonial__quote {
+    font-size: 0.9rem;
+    line-height: 1.9;
+    color: var(--text-body);
+    font-style: italic;
+}
+
+/* ── Tablet ── */
+@media (max-width: 900px) {
+    .testimonial {
+        grid-template-columns: 100px 1fr 100px;
+        padding: 60px 32px;
+        gap: 20px;
+    }
+
+    .testimonial__left,
+    .testimonial__right {
+        height: 360px;
+    }
+
+    .av-l1 {
+        width: 60px;
+        height: 60px;
+    }
+
+    .av-l2 {
+        width: 45px;
+        height: 45px;
+    }
+
+    .av-l3 {
+        width: 90px;
+        height: 90px;
+    }
+
+    .av-l4 {
+        width: 50px;
+        height: 50px;
+    }
+
+    .av-r1 {
+        width: 55px;
+        height: 55px;
+    }
+
+    .av-r2 {
+        width: 45px;
+        height: 45px;
+    }
+
+    .av-r3 {
+        width: 60px;
+        height: 60px;
+    }
+
+    .av-r4 {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+/* ── Mobile ── */
+@media (max-width: 600px) {
+    .testimonial {
+        grid-template-columns: 1fr;
+        padding: 40px 20px;
+        gap: 32px;
+    }
+
+    .testimonial__left,
+    .testimonial__right {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 12px;
+        height: auto;
+        position: static;
+    }
+
+    .testimonial__avatar {
+        position: static !important;
+        width: 55px !important;
+        height: 55px !important;
+    }
+}

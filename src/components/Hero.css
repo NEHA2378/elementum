@@ -1,0 +1,268 @@
+.hero {
+    max-width: 1320px;
+    margin: auto;
+    padding: 60px 60px 80px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.hero__deco-purple {
+    display: inline-block;
+    width: 50px;
+    vertical-align: middle;
+    margin-left: 20px;
+    margin-top: 50px;
+    transform: rotate(180deg);
+    opacity: 0.9;
+}
+
+.hero__deco-squiggle {
+    position: absolute;
+    left: 28px;
+    top: 240px;
+    width: 44px;
+    height: 110px;
+    border: 3px solid var(--coral);
+    border-radius: 50%;
+    border-right: none;
+    border-top: none;
+    transform: rotate(-20deg) scaleX(-1);
+    opacity: 0.7;
+}
+
+.hero__content {
+    max-width: 680px;
+    margin: 0 auto 48px;
+}
+
+.hero__title {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    color: var(--black);
+    margin-bottom: 24px;
+}
+
+.hl {
+    position: relative;
+    display: inline;
+}
+
+.hl--underline::after {
+    content: '';
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--black);
+}
+
+.hl--pink {
+    background: var(--pink-highlight);
+    padding: 0px 6px;
+    border-radius: 50px;
+}
+
+.hl--green {
+    background: var(--sage-light);
+    padding: 0px 8px;
+    border-radius: 50px;
+}
+
+.hero__subtitle {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+/* ── Desktop: scattered absolute layout ── */
+.hero__avatars {
+    position: relative;
+    height: 300px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.avatar {
+    position: absolute;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--white);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.avatar:hover {
+    transform: translateY(-6px) scale(1.05);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.2);
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.av-1 {
+    width: 100px;
+    height: 100px;
+    bottom: 20px;
+    left: 2%;
+}
+
+.av-2 {
+    width: 100px;
+    height: 100px;
+    bottom: 60px;
+    left: 10%;
+}
+
+.av-3 {
+    width: 110px;
+    height: 110px;
+    top: 80px;
+    left: 28%;
+}
+
+.av-4 {
+    width: 95px;
+    height: 95px;
+    bottom: 10px;
+    left: 38%;
+}
+
+.av-5 {
+    width: 100px;
+    height: 100px;
+    top: 100px;
+    left: 52%;
+}
+
+.av-6 {
+    width: 95px;
+    height: 95px;
+    bottom: 50px;
+    left: 60%;
+}
+
+.av-7 {
+    width: 115px;
+    height: 115px;
+    top: 80px;
+    right: 13%;
+}
+
+.av-8 {
+    width: 100px;
+    height: 100px;
+    bottom: 15px;
+    right: 1%;
+}
+
+/* ── Tablet ── */
+@media (max-width: 900px) {
+    .hero {
+        padding: 40px 32px 60px;
+    }
+
+    .hero__deco-purple {
+        display: none;
+    }
+
+    .hero__deco-squiggle {
+        display: none;
+    }
+
+    .hero__avatars {
+        height: 240px;
+    }
+
+    .av-1 {
+        width: 80px;
+        height: 80px;
+    }
+
+    .av-2 {
+        width: 80px;
+        height: 80px;
+    }
+
+    .av-3 {
+        width: 88px;
+        height: 88px;
+    }
+
+    .av-4 {
+        width: 76px;
+        height: 76px;
+    }
+
+    .av-5 {
+        width: 80px;
+        height: 80px;
+    }
+
+    .av-6 {
+        width: 76px;
+        height: 76px;
+    }
+
+    .av-7 {
+        width: 92px;
+        height: 92px;
+    }
+
+    .av-8 {
+        width: 80px;
+        height: 80px;
+    }
+}
+
+/* ── Mobile: switch to flex wrap ── */
+@media (max-width: 600px) {
+    .hero {
+        padding: 32px 20px 48px;
+    }
+
+    .hero__title {
+        font-size: clamp(1.6rem, 7vw, 2.2rem);
+    }
+
+    .hero__subtitle br {
+        display: none;
+    }
+
+    .hero__deco-purple {
+        display: none;
+    }
+
+    /* Override absolute positioning — go flex */
+    .hero__avatars {
+        position: static;
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 32px;
+    }
+
+    .avatar {
+        position: static;
+        width: 72px !important;
+        height: 72px !important;
+    }
+
+    .avatar:hover {
+        transform: translateY(-4px) scale(1.05);
+    }
+}
+
+@media (max-width: 380px) {
+    .avatar {
+        width: 60px !important;
+        height: 60px !important;
+    }
+}
