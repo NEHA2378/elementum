@@ -1,17 +1,17 @@
 import './Testimonial.css';
 
 const leftAvatars = [
-    { src: 'src/assets/Ellipse 263.png', cls: 'av-l1' },
-    { src: 'src/assets/Ellipse 266.png', cls: 'av-l2' },
-    { src: 'src/assets/Ellipse 267.png', cls: 'av-l3' },
-    { src: 'src/assets/Ellipse 268.png', cls: 'av-l4' },
+    { src: '/Ellipse 263.png', cls: 'av-l1' },
+    { src: '/Ellipse 266.png', cls: 'av-l2' },
+    { src: '/Ellipse 267.png', cls: 'av-l3' },
+    { src: '/Ellipse 268.png', cls: 'av-l4' },
 ];
 
 const rightAvatars = [
-    { src: 'src/assets/Ellipse 264.png', cls: 'av-r1' },
-    { src: 'src/assets/Ellipse 265.png', cls: 'av-r2' },
-    { src: 'src/assets/Ellipse 269.png', cls: 'av-r3' },
-    { src: 'src/assets/Ellipse 270.png', cls: 'av-r4' },
+    { src: '/Ellipse 264.png', cls: 'av-r1' },
+    { src: '/Ellipse 265.png', cls: 'av-r2' },
+    { src: '/Ellipse 269.png', cls: 'av-r3' },
+    { src: '/Ellipse 270.png', cls: 'av-r4' },
 ];
 
 export default function Testimonial() {

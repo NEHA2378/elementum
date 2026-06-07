@@ -27,7 +27,7 @@ export default function Services() {
             </div>
 
             <div className="services__list">
-                <img src="src/assets/Rectangle 661.png" alt="" className="services__rect" aria-hidden="true" />
+                <img src="/Rectangle 661.png" alt="" className="services__rect" aria-hidden="true" />
                 {services.map((s, i) => (
                     <div key={i} className="services__item">
                         <p className="services__category">{s.category}</p>

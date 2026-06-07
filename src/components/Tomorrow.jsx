@@ -23,7 +23,7 @@ export default function Tomorrow() {
                 <div className="tomorrow__glow" />
                 <img src="src/assets/Polygon 3.png" alt="" className="tomorrow__triangle" aria-hidden="true" />
                 <div className="tomorrow__img-wrap">
-                    <img src="src/assets/image 348.png" alt="Team meeting" />
+                    <img src="/image 348.png" alt="Team meeting" />
                 </div>
             </div>
 

@@ -5,11 +5,11 @@ export default function Progress() {
         <section className="progress">
 
             <div className="progress__left">
-                <img src="src/assets/Polygon 1.png" alt="" className="progress__tri-top" aria-hidden="true" />
+                <img src="/Polygon 1.png" alt="" className="progress__tri-top" aria-hidden="true" />
                 <div className="progress__img-wrap">
-                    <img src="src/assets/image 348 (1).png" alt="Team working" />
+                    <img src="/image 348 (1).png" alt="Team working" />
                 </div>
-                <img src="src/assets/Polygon 2.png" alt="" className="progress__tri-bottom" aria-hidden="true" />
+                <img src="/Polygon 2.png" alt="" className="progress__tri-bottom" aria-hidden="true" />
             </div>
 
             <div className="progress__right">
