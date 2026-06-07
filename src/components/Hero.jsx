@@ -1,14 +1,14 @@
 import './Hero.css';
 
 const avatars = [
-    { src: 'src/assets/Ellipse 262.png', cls: 'av-1' },
-    { src: 'src/assets/Ellipse 261.png', cls: 'av-2' },
-    { src: 'src/assets/Ellipse 255.png', cls: 'av-3' },
-    { src: 'src/assets/Ellipse 256.png', cls: 'av-4' },
-    { src: 'src/assets/Ellipse 257.png', cls: 'av-5' },
-    { src: 'src/assets/Ellipse 265.png', cls: 'av-6' },
-    { src: 'src/assets/Ellipse 259.png', cls: 'av-7' },
-    { src: 'src/assets/Ellipse 264.png', cls: 'av-8' },
+    { src: '/Ellipse 262.png', cls: 'av-1' },
+    { src: '/Ellipse 261.png', cls: 'av-2' },
+    { src: '/Ellipse 255.png', cls: 'av-3' },
+    { src: '/Ellipse 256.png', cls: 'av-4' },
+    { src: '/Ellipse 257.png', cls: 'av-5' },
+    { src: '/Ellipse 265.png', cls: 'av-6' },
+    { src: '/Ellipse 259.png', cls: 'av-7' },
+    { src: '/Ellipse 264.png', cls: 'av-8' },
 ];
 
 export default function Hero() {
