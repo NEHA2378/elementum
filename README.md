@@ -1,16 +1,84 @@
-# React + Vite
+# Elementum - React Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+A pixel-perfect, fully responsive React implementation of the **Elementum** design built from a Figma file. The project focuses on clean component architecture, responsive layouts, and attention to design details.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
+- **React** (Vite)
+- **CSS** (component-scoped, no UI libraries)
+- **Google Fonts** — Playfair Display + DM Sans
+- **Git & GitHub** — version control
+- **Vercel** — deployment
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Project Structure
+src/
+├── components/
+│   ├── Navbar.jsx / Navbar.css
+│   ├── Hero.jsx / Hero.css
+│   ├── Tomorrow.jsx / Tomorrow.css
+│   ├── Progress.jsx / Progress.css
+│   ├── Services.jsx / Services.css
+│   ├── Testimonial.jsx / Testimonial.css
+│   ├── Newsletter.jsx / Newsletter.css
+│   └── Footer.jsx / Footer.css
+├── App.jsx
+├── main.jsx
+└── index.css
+public/
+└── (all image assets)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📄 Sections
+| Section | Description |
+|---|---|
+| Navbar | Sticky navbar with hamburger menu on mobile |
+| Hero | Large heading with highlights and scattered avatars |
+| Tomorrow | Two-column layout with circular image |
+| Progress | Mirrored layout with decorative triangles |
+| Services | Table-style service list with hover effects |
+| Testimonials | Customer quote with scattered avatars |
+| Newsletter | CTA section with subscribe button |
+| Footer | 4-column grid with links and contact info |
+
+---
+
+## ✨ Features
+- ✅ Pixel-perfect Figma implementation
+- ✅ Fully responsive — mobile, tablet, desktop
+- ✅ Hover states and micro-interactions
+- ✅ Clean reusable component structure
+- ✅ No UI libraries — pure React + CSS
+- ✅ Optimized for production (Vercel)
+
+---
+
+## Run Locally
+
+```bash
+# Clone the repo
+git clone https://github.com/NEHA2378/elementum.git
+
+# Navigate to project
+cd elementum
+
+# Install dependencies
+npm install
+
+# Start dev server
+npm run dev
+```
+
+---
+
+## Live Demo
+[View Live on Vercel](https://elementum-176q.vercel.app/)
+
+---
+
+## Developed By
+**Neha Parmar**
